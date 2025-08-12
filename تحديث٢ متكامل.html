@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cybersecurity & Android Tools Showcase">
+    <title>عرض أدوات الأمن السيبراني وأدوات أندرويد</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {font-family: 'Poppins', sans-serif; margin: 0; padding: 0; color: #fff; background: #000; overflow-x: hidden; direction: rtl;}
+        #particles-js {position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle, #0f0c29, #302b63, #24243e);}
+        header {background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1558494949-ef0d94435edc?q=80&w=2070&auto=format&fit=crop') no-repeat center center; background-size: cover; color: white; padding: 100px 20px; text-align: center; border-radius: 0 0 50px 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);}
+        header h1 {font-size: 3.5em; margin: 0; text-transform: uppercase; letter-spacing: 4px; animation: glow 2s ease-in-out infinite alternate;}
+        @keyframes glow {from {text-shadow: 0 0 10px #ffd700, 0 0 20px #ffd700;} to {text-shadow: 0 0 20px #ffd700, 0 0 30px #ff4da6;}}
+        header h1::after {content: 'Mr.X'; display: block; font-size: 1.2em; color: #ffd700; margin-top: 15px; font-weight: bold; letter-spacing: 2px;}
+        header p {font-size: 1.2em; max-width: 900px; margin: 20px auto 0; opacity: 0.95;}
+        .product-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; padding: 40px 20px; max-width: 1200px; margin: 30px auto;}
+        .product-card {background: rgba(255,255,255,0.04); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.06); border-radius: 15px; padding: 20px; text-align: center; box-shadow: 0 8px 32px rgba(0,0,0,0.37); transition: transform 0.4s ease, box-shadow 0.4s ease;}
+        .product-card:hover {transform: translateY(-10px) scale(1.03); box-shadow: 0 12px 40px rgba(255,215,0,0.12);}
+        .product-card img {max-width: 100%; height: auto; border-radius: 10px; margin-bottom: 15px; transition: transform 0.3s ease;}
+        .product-card:hover img {transform: scale(1.05);}
+        .product-card h3 {margin: 10px 0; color: #ffd700; font-size: 1.1em;}
+        .product-card p {color: #ddd; font-size: 0.9em; line-height: 1.4;}
+        .product-card button {background: linear-gradient(45deg, #ffd700, #ff4da6); color: #fff; border: none; padding: 10px 18px; cursor: pointer; border-radius: 25px; font-weight: bold;}
+        footer {text-align: center; padding: 40px 20px; color: #ddd; background: rgba(0,0,0,0.5); border-top: 1px solid rgba(255,255,255,0.06);}
+        h2.section-title {grid-column: 1/-1; text-align:center; color:#ffd700; font-size:2em; margin: 10px 0 20px 0;}
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <header data-aos="fade-down" data-aos-duration="1500">
+        <h1>عرض أدوات الأمن السيبراني</h1>
+        <p>اكتشف مجموعة من الأدوات المتقدمة للاختبار الأمني ومراجعة نقاط الضعف — مخصصة للاستخدام المصرح به فقط.</p>
+    </header>
+
+    <!-- القسم الأول: منتجات الأمن السيبراني (30 بطاقة) -->
+    <section class="product-grid" aria-label="Cybersecurity Tools">
+        <h2 class="section-title">Cybersecurity Tools Showcase</h2>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+            <img src="https://via.placeholder.com/250x150?text=Network+Scanner" alt="Network Scanner">
+            <h3>Network Scanner</h3>
+            <p>Scans networks for vulnerabilities and open services.</p>
+            <p>Price: $99</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+            <img src="https://via.placeholder.com/250x150?text=Traffic+Analyzer" alt="Traffic Analyzer">
+            <h3>Traffic Analyzer</h3>
+            <p>Analyzes network traffic in real-time to detect anomalies.</p>
+            <p>Price: $149</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+            <img src="https://via.placeholder.com/250x150?text=Web+Security+Tester" alt="Web Security Tester">
+            <h3>Web Security Tester</h3>
+            <p>Tests web applications for common security flaws.</p>
+            <p>Price: $79</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+            <img src="https://via.placeholder.com/250x150?text=Password+Cracker" alt="Password Cracker">
+            <h3>Password Cracker</h3>
+            <p>Helps assess password strength (for authorized testing).</p>
+            <p>Price: $129</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+            <img src="https://via.placeholder.com/250x150?text=Network+Monitor" alt="Network Monitor">
+            <h3>Network Monitor</h3>
+            <p>Monitors network activity and raises alerts on suspicious behavior.</p>
+            <p>Price: $89</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="600">
+            <img src="https://via.placeholder.com/250x150?text=System+Analyzer" alt="System Analyzer">
+            <h3>System Analyzer</h3>
+            <p>Analyzes host systems for misconfigurations and vulnerabilities.</p>
+            <p>Price: $199</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="700">
+            <img src="https://via.placeholder.com/250x150?text=Database+Security+Tool" alt="Database Security Tool">
+            <h3>Database Security Tool</h3>
+            <p>Scans databases for insecure settings and leaks.</p>
+            <p>Price: $109</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="800">
+            <img src="https://via.placeholder.com/250x150?text=API+Scanner" alt="API Scanner">
+            <h3>API Scanner</h3>
+            <p>Inspects APIs for improper authentication and input validation issues.</p>
+            <p>Price: $119</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="900">
+            <img src="https://via.placeholder.com/250x150?text=Cyberattack+Simulator" alt="Cyberattack Simulator">
+            <h3>Cyberattack Simulator</h3>
+            <p>Simulates attack scenarios for security training and testing.</p>
+            <p>Price: $139</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1000">
+            <img src="https://via.placeholder.com/250x150?text=Wireless+Security+Tool" alt="Wireless Security Tool">
+            <h3>Wireless Security Tool</h3>
+            <p>Checks wireless networks for weak encryption and misconfigurations.</p>
+            <p>Price: $159</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1100">
+            <img src="https://via.placeholder.com/250x150?text=Vulnerability+Tracker" alt="Vulnerability Tracker">
+            <h3>Vulnerability Tracker</h3>
+            <p>Tracks discovered vulnerabilities and their remediation status.</p>
+            <p>Price: $99</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1200">
+            <img src="https://via.placeholder.com/250x150?text=App+Security+Tester" alt="App Security Tester">
+            <h3>App Security Tester</h3>
+            <p>Performs security checks on desktop and web applications.</p>
+            <p>Price: $129</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1300">
+            <img src="https://via.placeholder.com/250x150?text=System+Security+Analyzer" alt="System Security Analyzer">
+            <h3>System Security Analyzer</h3>
+            <p>Comprehensive system-wide security analysis.</p>
+            <p>Price: $89</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1400">
+            <img src="https://via.placeholder.com/250x150?text=Penetration+Tester" alt="Penetration Tester">
+            <h3>Penetration Tester</h3>
+            <p>Performs controlled penetration tests against targets.</p>
+            <p>Price: $179</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1500">
+            <img src="https://via.placeholder.com/250x150?text=Cloud+Security+Scanner" alt="Cloud Security Scanner">
+            <h3>Cloud Security Scanner</h3>
+            <p>Audits cloud infrastructure for misconfigurations and risks.</p>
+            <p>Price: $149</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1600">
+            <img src="https://via.placeholder.com/250x150?text=Network+Traffic+Analyzer" alt="Network Traffic Analyzer">
+            <h3>Network Traffic Analyzer</h3>
+            <p>Deep packet inspection and traffic analysis tools.</p>
+            <p>Price: $109</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1700">
+            <img src="https://via.placeholder.com/250x150?text=Cyber+Audit+Tool" alt="Cyber Audit Tool">
+            <h3>Cyber Audit Tool</h3>
+            <p>Assists with compliance checks and security audits.</p>
+            <p>Price: $99</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1800">
+            <img src="https://via.placeholder.com/250x150?text=Malware+Detector" alt="Malware Detector">
+            <h3>Malware Detector</h3>
+            <p>Detects malicious software and suspicious binaries.</p>
+            <p>Price: $199</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1900">
+            <img src="https://via.placeholder.com/250x150?text=Mobile+App+Security" alt="Mobile App Security">
+            <h3>Mobile App Security</h3>
+            <p>Security testing focused on mobile applications.</p>
+            <p>Price: $119</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2000">
+            <img src="https://via.placeholder.com/250x150?text=Network+Vulnerability+Scanner" alt="Network Vulnerability Scanner">
+            <h3>Network Vulnerability Scanner</h3>
+            <p>Automated scanning for network-based vulnerabilities.</p>
+            <p>Price: $139</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2100">
+            <img src="https://via.placeholder.com/250x150?text=Server+Security+Tool" alt="Server Security Tool">
+            <h3>Server Security Tool</h3>
+            <p>Scans and reports server-side security issues.</p>
+            <p>Price: $89</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2200">
+            <img src="https://via.placeholder.com/250x150?text=Attack+Simulator" alt="Attack Simulator">
+            <h3>Attack Simulator</h3>
+            <p>Creates realistic attack flows for red-team exercises.</p>
+            <p>Price: $159</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2300">
+            <img src="https://via.placeholder.com/250x150?text=Website+Security+Analyzer" alt="Website Security Analyzer">
+            <h3>Website Security Analyzer</h3>
+            <p>Analyzes web servers and site configurations for vulnerabilities.</p>
+            <p>Price: $129</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2400">
+            <img src="https://via.placeholder.com/250x150?text=Cloud+Vulnerability+Tool" alt="Cloud Vulnerability Tool">
+            <h3>Cloud Vulnerability Tool</h3>
+            <p>Detects misconfigurations and exposures in cloud services.</p>
+            <p>Price: $179</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2500">
+            <img src="https://via.placeholder.com/250x150?text=Mobile+Security+Scanner" alt="Mobile Security Scanner">
+            <h3>Mobile Security Scanner</h3>
+            <p>Scans mobile devices and apps for common issues.</p>
+            <p>Price: $99</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2600">
+            <img src="https://via.placeholder.com/250x150?text=Data+Traffic+Analyzer" alt="Data Traffic Analyzer">
+            <h3>Data Traffic Analyzer</h3>
+            <p>Analyzes large-scale data flows for threats and leaks.</p>
+            <p>Price: $149</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2700">
+            <img src="https://via.placeholder.com/250x150?text=Malware+Scanner" alt="Malware Scanner">
+            <h3>Malware Scanner</h3>
+            <p>Scans file systems and binaries for malware indicators.</p>
+            <p>Price: $119</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2800">
+            <img src="https://via.placeholder.com/250x150?text=Server+Vulnerability+Tool" alt="Server Vulnerability Tool">
+            <h3>Server Vulnerability Tool</h3>
+            <p>Identifies and reports server vulnerabilities and exposures.</p>
+            <p>Price: $139</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2900">
+            <img src="https://via.placeholder.com/250x150?text=Web+Security+Enhancer" alt="Web Security Enhancer">
+            <h3>Web Security Enhancer</h3>
+            <p>Provides hardening recommendations and fixes for web apps.</p>
+            <p>Price: $109</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="3000">
+            <img src="https://via.placeholder.com/250x150?text=Network+Security+Scanner" alt="Network Security Scanner">
+            <h3>Network Security Scanner</h3>
+            <p>Comprehensive network security scanning and reporting tool.</p>
+            <p>Price: $199</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+    </section>
+
+    <!-- القسم الثاني: أدوات اختراق الأندرويد (30 بطاقة) -->
+    <section class="product-grid" aria-label="Android Tools">
+        <h2 class="section-title">أدوات اختراق الأندرويد</h2>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+            <img src="https://via.placeholder.com/250x150?text=Android+Exploit+Tool" alt="Android Exploit Tool">
+            <h3>Android Exploit Tool</h3>
+            <p>أداة لتقييم ثغرات نظام الأندرويد (للاستخدام المصرح به فقط).</p>
+            <p>Price: $99</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+            <img src="https://via.placeholder.com/250x150?text=APK+Analyzer" alt="APK Analyzer">
+            <h3>APK Analyzer</h3>
+            <p>تحليل ملفات APK لاستخراج المعلومات البنيوية واكتشاف المشكلات الأمنيّة.</p>
+            <p>Price: $89</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+            <img src="https://via.placeholder.com/250x150?text=Android+Keylogger" alt="Android Keylogger">
+            <h3>Android Keylogger</h3>
+            <p>أداة اختبار لضمان اكتشاف تطبيقات تسجيل الضربات (للاستخدام المصرح به).</p>
+            <p>Price: $129</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+            <img src="https://via.placeholder.com/250x150?text=Mobile+Pentest+Suite" alt="Mobile Pentest Suite">
+            <h3>Mobile Pentest Suite</h3>
+            <p>حزمة أدوات لاختبار أمان تطبيقات الأندرويد ومكوّناتها.</p>
+            <p>Price: $149</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+            <img src="https://via.placeholder.com/250x150?text=Android+Network+Sniffer" alt="Android Network Sniffer">
+            <h3>Android Network Sniffer</h3>
+            <p>يراقب حركة الشبكة على الأجهزة المحمولة لتحليل الاتصالات (للاستخدام المصرح به).</p>
+            <p>Price: $109</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="600">
+            <img src="https://via.placeholder.com/250x150?text=App+Cloner+Pro" alt="App Cloner Pro">
+            <h3>App Cloner Pro</h3>
+            <p>يستنسخ التطبيقات لأغراض الاختبار البيئي والتوافقية.</p>
+            <p>Price: $79</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="700">
+            <img src="https://via.placeholder.com/250x150?text=Root+Access+Tool" alt="Root Access Tool">
+            <h3>Root Access Tool</h3>
+            <p>أداة مساعدة لإدارة صلاحيات الروت لأغراض الاختبار.</p>
+            <p>Price: $139</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="800">
+            <img src="https://via.placeholder.com/250x150?text=Android+Spy+Suite" alt="Android Spy Suite">
+            <h3>Android Spy Suite</h3>
+            <p>مجموعة أدوات لاختبار اكتشاف برمجيات التجسّس (للاستخدام المصرح به).</p>
+            <p>Price: $199</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="900">
+            <img src="https://via.placeholder.com/250x150?text=WiFi+Hack+Tool" alt="WiFi Hack Tool">
+            <h3>WiFi Hack Tool</h3>
+            <p>أداة تقييم لأمن شبكات الواي فاي المحمولة (للاستخدام المصرح به).</p>
+            <p>Price: $159</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1000">
+            <img src="https://via.placeholder.com/250x150?text=SMS+Interceptor" alt="SMS Interceptor">
+            <h3>SMS Interceptor</h3>
+            <p>أداة اختبار لاعتراض الرسائل لأغراض فحص الحماية (مصرّح فقط).</p>
+            <p>Price: $119</p>
+            <button class="buy-now">Buy Now</button>
+        </div>
+        <!-- 20 إضافية أدناه -->
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1100"><img src="https://via.placeholder.com/250x150?text=Android+Forensics+Kit" alt="Android Forensics Kit"><h3>Android Forensics Kit</h3><p>أدوات فحص جنائي للهواتف المحمولة (مصرّح به).</p><p>Price: $149</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1200"><img src="https://via.placeholder.com/250x150?text=Mobile+Reverse+Engineer" alt="Mobile Reverse Engineer"><h3>Mobile Reverse Engineer</h3><p>أداة لتحليل التطبيقات في بيئة اختبار آمنة.</p><p>Price: $159</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1300"><img src="https://via.placeholder.com/250x150?text=Dalvik+Inspector" alt="Dalvik Inspector"><h3>Dalvik Inspector</h3><p>تحليل طبقات الدالفك للحزم المحمولة.</p><p>Price: $89</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1400"><img src="https://via.placeholder.com/250x150?text=Android+Emulator+Toolkit" alt="Android Emulator Toolkit"><h3>Android Emulator Toolkit</h3><p>أدوات محاكاة لتشغيل التطبيقات واختبارها بأمان.</p><p>Price: $99</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1500"><img src="https://via.placeholder.com/250x150?text=Permission+Auditor" alt="Permission Auditor"><h3>Permission Auditor</h3><p>يفحص أذونات التطبيقات ويقترح حدّها لتحسين الأمان.</p><p>Price: $69</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1600"><img src="https://via.placeholder.com/250x150?text=Intent+Monitor" alt="Intent Monitor"><h3>Intent Monitor</h3><p>يراقب تبادل الـ Intents بين التطبيقات لاكتشاف السلوكيات غير المرغوبة.</p><p>Price: $79</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1700"><img src="https://via.placeholder.com/250x150?text=Battery+Drain+Analyzer" alt="Battery Drain Analyzer"><h3>Battery Drain Analyzer</h3><p>يحلل استهلاك الطاقة للتطبيقات لتحديد سلوكيات مشبوهة.</p><p>Price: $59</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1800"><img src="https://via.placeholder.com/250x150?text=Sensor+Spoofer" alt="Sensor Spoofer"><h3>Sensor Spoofer</h3><p>أداة لاختبار استجابة التطبيقات عند تزوير بيانات الحساسات.</p><p>Price: $89</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="1900"><img src="https://via.placeholder.com/250x150?text=Bluetooth+Sniffer" alt="Bluetooth Sniffer"><h3>Bluetooth Sniffer</h3><p>يراقب ويحلل اتصالات البلوتوث في بيئة الاختبار.</p><p>Price: $119</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2000"><img src="https://via.placeholder.com/250x150?text=NFC+Toolset" alt="NFC Toolset"><h3>NFC Toolset</h3><p>أدوات لاختبار تفاعلات NFC وحمايتها.</p><p>Price: $99</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2100"><img src="https://via.placeholder.com/250x150?text=SMS+Spoof+Tester" alt="SMS Spoof Tester"><h3>SMS Spoof Tester</h3><p>أداة اختبار لمنع استخدام رسائل مزيفة في التطبيقات.</p><p>Price: $79</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2200"><img src="https://via.placeholder.com/250x150?text=PlayStore+Scanner" alt="PlayStore Scanner"><h3>PlayStore Scanner</h3><p>يفحص تطبيقات متجر Play بحثًا عن سلوكيات مشبوهة أو خبيثة.</p><p>Price: $89</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2300"><img src="https://via.placeholder.com/250x150?text=APK+Hardening+Tool" alt="APK Hardening Tool"><h3>APK Hardening Tool</h3><p>يساعد على تشديد الحماية داخل حزم التطبيقات.</p><p>Price: $129</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2400"><img src="https://via.placeholder.com/250x150?text=Dynamic+Analysis+Suite" alt="Dynamic Analysis Suite"><h3>Dynamic Analysis Suite</h3><p>تشغيل التطبيقات ومراقبة سلوكها الديناميكي في بيئة معزولة.</p><p>Price: $159</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2500"><img src="https://via.placeholder.com/250x150?text=Static+Analysis+Pro" alt="Static Analysis Pro"><h3>Static Analysis Pro</h3><p>فحص الكود الثابت للتطبيقات لاكتشاف نقاط الضعف.
+</p><p>Price: $119</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2600"><img src="https://via.placeholder.com/250x150?text=ADB+GUI" alt="ADB GUI"><h3>ADB GUI</h3><p>واجهة رسومية لأوامر ADB لتسهيل العمل في بيئات الاختبار.</p><p>Price: $69</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2700"><img src="https://via.placeholder.com/250x150?text=App+Protector" alt="App Protector"><h3>App Protector</h3><p>أدوات لحماية التطبيقات أثناء التطوير والنشر.</p><p>Price: $99</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2800"><img src="https://via.placeholder.com/250x150?text=Frida+Toolkit" alt="Frida Toolkit"><h3>Frida Toolkit</h3><p>مجموعة أدوات للعمل مع Frida لتحليل سلوك التطبيقات runtime.</p><p>Price: $139</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="2900"><img src="https://via.placeholder.com/250x150?text=Magisk+Manager+Tool" alt="Magisk Manager Tool"><h3>Magisk Manager Tool</h3><p>أدوات لإدارة وحدات Magisk وصلاحيات النظام في بيئة الاختبار.</p><p>Price: $89</p><button class="buy-now">Buy Now</button></div>
+        <div class="product-card" data-aos="fade-up" data-aos-delay="3000"><img src="https://via.placeholder.com/250x150?text=System+Hook+Analyzer" alt="System Hook Analyzer"><h3>System Hook Analyzer</h3><p>يكشف التبديلات غير المصرح بها للروابط والنُظم في التطبيقات.</p><p>Price: $129</p><button class="buy-now">Buy Now</button></div>
+    </section>
+
+    <footer>
+        <p>Copyright © 2025 - Cybersecurity Tools Showcase - Mr.X</p>
+        <p>Intended for authorized security testing only.</p>
+        <p style="margin-top:10px; font-size:0.9em; color:#bbb;">Contact: <a href="https://t.me/C_o_d_e_r1" style="color:#ffd700; text-decoration:none;">@C_o_d_e_r1</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({duration: 1200, easing: 'ease-in-out', once: true});
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 100, density: { enable: true, value_area: 800 } },
+                color: { value: ['#ffd700', '#ff4da6', '#00ffcc'] },
+                shape: { type: 'polygon', polygon: { nb_sides: 5 } },
+                opacity: { value: 0.6, random: true },
+                size: { value: 4, random: true },
+                line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.3, width: 1.5 },
+                move: { enable: true, speed: 4 }
+            },
+            interactivity: { detect_on: 'canvas', events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: true, mode: 'push' }, resize: true }, modes: { grab: { distance: 200, line_linked: { opacity: 0.7 } }, push: { particles_nb: 6 } } },
+            retina_detect: true
+        });
+
+        document.querySelectorAll('.buy-now').forEach(btn => {
+            btn.addEventListener('click', ()=>{
+                alert('Contact the developer to place your order.');
+                window.location.href='https://t.me/C_o_d_e_r1';
+            });
+        });
+    </script>
+</body>
+</html>
